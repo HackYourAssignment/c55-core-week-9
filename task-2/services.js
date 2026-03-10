@@ -15,7 +15,15 @@ const API_BASE_URL = 'https://api.nobelprize.org/2.1';
  * @param {Function} onError - Callback for fetch errors
  */
 export function fetchNobelPrizes(filters = {}, onSuccess, onError) {
-  let url = ''; // TODO Construct the full URL with query parameters;
+  let url = `${API_BASE_URL}/nobelPrizes?offset=${filters.offset}&limit=${filters.limit}&sort=desc`;
+
+  if (filters.year !== 'all') {
+    url = url + `&nobelPrizeYear=${filters.year}`;
+  }
+
+  if (filters.category !== 'all') {
+    url = url + `&nobelPrizeCategory=${filters.category}`;
+  }
 
   fetchData(url, onSuccess, onError);
 }
