@@ -50,7 +50,7 @@ app.get('/users/:id', (req, res) => {
 
 // CREATE a new user
 app.post('/users', async (req, res) => {
-  const { name, email, password, role, department } = req.body;
+  const { name, email, password, role, active, department } = req.body;
   const hashedPassword = await bcrypt.hash(password, 10);
   const users = readUsers();
   const newUser = {
@@ -59,7 +59,7 @@ app.post('/users', async (req, res) => {
     email,
     password: hashedPassword,
     role,
-    active: true,
+    active,
     createdAt: new Date().toISOString(),
     lastLogin: null,
     department,
@@ -75,12 +75,13 @@ app.put('/users/:id', async (req, res) => {
   const users = readUsers();
   const userIndex = users.findIndex((u) => u.id === parseInt(req.params.id));
   if (userIndex !== -1) {
-    const { name, email, password, role, department } = req.body;
+    const { name, email, password, role, active, department } = req.body;
     const updatedUser = {
       ...users[userIndex],
       name,
       email,
       role,
+      active,
       department,
       ...(password && { password: await bcrypt.hash(password, 10) }), // Update password if provided
     };
