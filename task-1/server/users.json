@@ -109,28 +109,6 @@
       "createdAt": "2024-09-14T12:30:00Z",
       "lastLogin": "2026-02-03T13:00:00Z",
       "department": "Engineering"
-    },
-    {
-      "id": 12,
-      "name": "moon alsqyan",
-      "email": "example@example.com",
-      "password": "$2b$10$8QO7/kr6VpXNvIeyBv7ZkezYjCZw.PBXW8NHJKi/wq5jArd/ngHpO",
-      "role": "user",
-      "active": true,
-      "createdAt": "2026-03-11T15:43:05.750Z",
-      "lastLogin": null,
-      "department": "backend div"
-    },
-    {
-      "id": 13,
-      "name": "monerh alsqyan",
-      "email": "test@example.com",
-      "password": "$2b$10$NbnuWQTVmYwUl7EbJHQig.ZTIsqt.n..jWJ8dAMu5YkuGC350Zkfi",
-      "role": "user",
-      "active": true,
-      "createdAt": "2026-03-11T15:49:50.356Z",
-      "lastLogin": null,
-      "department": "backend"
     }
   ]
 }
