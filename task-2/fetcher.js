@@ -4,6 +4,7 @@
  * @param {Function} onSuccess Called with data for successful fetch
  * @param {Function} onError Called with an Error object for fetch errors
  */
+
 export function fetchData(url, onSuccess, onError) {
   fetch(url)
     .then((response) => {
