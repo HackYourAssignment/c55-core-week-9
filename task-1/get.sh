@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
 
-curl http://localhost:3000/users/11
+curl -X GET http://localhost:3000/users/11
